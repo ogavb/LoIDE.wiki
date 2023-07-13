@@ -1,4 +1,4 @@
-# Configuration of available services
+# Available services
 
 | Type                      | `object`                                                |
 | ------------------------- | ------------------------------------------------------- |
