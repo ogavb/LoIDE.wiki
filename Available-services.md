@@ -1,4 +1,4 @@
-# Available services
+# Configuration of services‐schema.json
 
 | Type                      | `object`                                                |
 | ------------------------- | ------------------------------------------------------- |
