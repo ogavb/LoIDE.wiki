@@ -1,7 +1,5 @@
 # Configuration of available services
 
-**Title:** Configuration of available services
-
 | Type                      | `object`                                                |
 | ------------------------- | ------------------------------------------------------- |
 | **Additional properties** | [[Not allowed]](# "Additional Properties not allowed.") |
